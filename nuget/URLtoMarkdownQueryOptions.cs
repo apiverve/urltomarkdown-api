@@ -11,7 +11,7 @@ namespace APIVerve.API.URLtoMarkdown
     public class URLtoMarkdownQueryOptions
     {
         /// <summary>
-        /// The URL of the webpage to convert to Markdown
+        /// The URL of the webpage to convert to Markdown; without a scheme, https:// is assumed
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }
